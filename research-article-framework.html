@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Research Article Framework | ScientificSupport</title>
+<meta name="description" content="IMRaD-based research article framework with detailed section-level guidance and pictorial process representations."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0f1e38;--blue:#4a86d4;--soft:#eaf3ff;--cream:#faf8f3;--line:rgba(15,30,56,.12);--text:#1a1a2e;--mid:#4a5568;--light:#8896aa}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.7}
+nav{height:62px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 28px}
+.brand{font-family:'Playfair Display',serif;color:#ecf1fb;text-decoration:none;font-size:20px}.brand em{font-style:normal;color:#7ab3f0}.back{color:rgba(255,255,255,.65);text-decoration:none;font-size:13px}
+.hero{padding:56px 24px;background:linear-gradient(160deg,#0f1e38 0%,#214778 100%)}.hero-wrap{max-width:1040px;margin:0 auto}.kicker{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9ec4f5}h1{font-family:'Playfair Display',serif;color:#f3f6fd;font-size:38px;font-weight:500;margin-top:8px;line-height:1.2} .hero p{color:rgba(255,255,255,.7);max-width:720px;margin-top:12px}
+.container{max-width:1040px;margin:0 auto;padding:36px 24px}
+h2{font-family:'Playfair Display',serif;font-size:30px;font-weight:500;margin-bottom:10px}.lead{color:var(--light);margin-bottom:22px}
+.imrad{display:grid;grid-template-columns:repeat(5,minmax(130px,1fr));gap:10px}
+.block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;min-height:128px;position:relative}
+.block .tag{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#2f5e9c;background:var(--soft);border:1px solid #cfe0f5;padding:3px 6px;border-radius:999px;display:inline-block;margin-bottom:6px}
+.block h3{font-size:14px;color:var(--navy);margin-bottom:4px}.block p{font-size:12px;color:var(--mid);line-height:1.5}
+.block:after{content:'→';position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:#7ea4d6;font-size:18px}.imrad .block:last-child:after{display:none}
+.panel{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.panel h3{font-size:15px;color:var(--navy);margin-bottom:8px}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.q{background:#f8fbff;border:1px solid #d8e7fa;border-radius:10px;padding:10px}
+.q h4{font-size:12px;color:#2a4f84}.q p{font-size:12px;color:var(--mid)}
+.table{margin-top:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.r{display:grid;grid-template-columns:220px 1fr;border-bottom:1px solid var(--line)}.r:last-child{border-bottom:none}.r div{padding:12px 14px;font-size:13px}.r .c1{background:#f9fbff;color:var(--navy);font-weight:500}
+.footer{padding:32px 24px;text-align:center;color:#66758f;font-size:12px}
+@media(max-width:900px){.imrad{grid-template-columns:1fr}.block:after{content:'↓';left:50%;right:auto;top:auto;bottom:-16px;transform:translateX(-50%)}.imrad .block:last-child:after{display:none}.qgrid{grid-template-columns:1fr}.r{grid-template-columns:1fr}}
+
+/* Dark theme overrides */
+body{background:
+  radial-gradient(900px 500px at 20% 0%,rgba(201,168,76,0.10),transparent 60%),
+  radial-gradient(900px 500px at 100% 10%,rgba(99,164,255,0.10),transparent 55%),
+  linear-gradient(180deg,#06101d 0%,#0a1526 100%);color:#e6eef9}
+nav{background:rgba(6,16,29,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(180,204,235,0.12)}
+.hero{background:linear-gradient(160deg,#08111e 0%,#101f35 100%)}
+.block,.panel,.table,.row,.q{background:#0e1a2d;border-color:rgba(180,204,235,0.12)}
+.block h3,.panel h3,.row .c1,h1,h2,.brand{color:#f6f9fe}
+.block p,.lead,.q p,.row div,.footer{color:#b6c5da}
+.tag,.badge{background:#13253f;color:#dce9fb;border-color:rgba(99,164,255,0.24)}
+.q{background:#0a1424}
+.r .c1{background:#0a1424;color:#f6f9fe}
+.figure-strip{margin-top:18px;background:#0e1a2d;border:1px solid rgba(180,204,235,0.12);border-radius:16px;padding:18px}
+.figure-strip-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px}
+.figure-strip h3{font-family:'Playfair Display',serif;font-size:18px;color:#f6f9fe;font-weight:500}
+.figure-strip p{font-size:12.5px;color:#b6c5da;max-width:640px}
+.icon-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.icon-box{background:#0a1424;border:1px solid rgba(180,204,235,0.12);border-radius:14px;padding:14px}
+.icon-box svg{width:24px;height:24px;stroke:#d4b15a;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.icon-box h4{font-size:13px;color:#f6f9fe;font-weight:500;margin-bottom:4px}
+.icon-box p{font-size:12px;color:#b6c5da;line-height:1.6}
+
+</style>
+</head>
+<body>
+<nav><a class="brand" href="index.html">Scientific<em>Support</em></a><a class="back" href="index.html#services">Back to services</a></nav>
+<section class="hero"><div class="hero-wrap"><div class="kicker">Service Framework</div><h1>Research Article: IMRaD architecture with scientific logic control</h1><p>Every section of an original article addresses a specific reviewer question. This framework ensures continuity from hypothesis to interpretation.</p></div></section>
+<main class="container">
+  <section class="figure-strip" aria-label="Research article illustration">
+    <div class="figure-strip-top">
+      <div>
+        <h3>Scientific illustration: IMRaD flow and evidence spine</h3>
+        <p>A visual layer for original research articles, linking hypothesis, methods, results, and discussion using icon-based stages.</p>
+      </div>
+    </div>
+    <div class="icon-row">
+      <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><h4>Intro</h4><p>Define the research question and rationale.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h6M8 16h4"/></svg><h4>Methods</h4><p>Explain design, sampling, and analysis.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M5 20h14"/><path d="M6 16l4-4 3 3 5-6"/></svg><h4>Results</h4><p>Present figures, tables, and findings.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/></svg><h4>Discussion</h4><p>Interpret the findings and limits.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h5M8 16h6"/></svg><h4>Conclusion</h4><p>State the contribution and next steps.</p></div>
+    </div>
+  </section>
+  <h2>Pictorial representation: IMRaD knowledge pipeline</h2>
+  <p class="lead">Use this as a section-by-section blueprint while drafting or revising your manuscript.</p>
+  <div class="imrad">
+    <article class="block"><span class="tag">I</span><h3>Introduction</h3><p>Why this problem matters, what remains unknown, and what this study specifically asks.</p></article>
+    <article class="block"><span class="tag">M</span><h3>Methods</h3><p>How the study was designed, measured, and analyzed in reproducible detail.</p></article>
+    <article class="block"><span class="tag">R</span><h3>Results</h3><p>What was observed, with figure-linked narrative and statistical precision.</p></article>
+    <article class="block"><span class="tag">D</span><h3>Discussion</h3><p>What findings mean relative to literature, limitations, and scientific significance.</p></article>
+    <article class="block"><span class="tag">C</span><h3>Conclusion</h3><p>Core contribution, bounded claims, and realistic next-step implications.</p></article>
+  </div>
+
+  <section class="panel">
+    <h3>Pictorial representation: reviewer-question matrix</h3>
+    <div class="qgrid">
+      <div class="q"><h4>Novelty question</h4><p>Answered by Introduction gap statement and objective/hypothesis specificity.</p></div>
+      <div class="q"><h4>Validity question</h4><p>Answered by Methods clarity, controls, ethics, and analysis transparency.</p></div>
+      <div class="q"><h4>Evidence question</h4><p>Answered by Results ordering, figure readability, and exact outcome reporting.</p></div>
+      <div class="q"><h4>Meaning question</h4><p>Answered by Discussion interpretation, boundary conditions, and limitations.</p></div>
+    </div>
+  </section>
+
+  <h2 style="margin-top:20px;">Layer-by-layer writing framework</h2>
+  <div class="table">
+    <div class="r"><div class="c1">Layer 1: Front Matter</div><div>Title precision, indexed keywords, and structured abstract that mirrors objective-method-results-conclusion flow.</div></div>
+    <div class="r"><div class="c1">Layer 2: Problem Logic</div><div>Introduction funnel from broad field context to unresolved gap and testable study objective.</div></div>
+    <div class="r"><div class="c1">Layer 3: Reproducibility Core</div><div>Methods with design, participants/samples, instruments, procedures, statistics, and ethics sequence.</div></div>
+    <div class="r"><div class="c1">Layer 4: Evidence Narrative</div><div>Results presented in a purposeful order that matches objective hierarchy and figure/table references.</div></div>
+    <div class="r"><div class="c1">Layer 5: Inference Discipline</div><div>Discussion balances interpretation with caution, contrasting findings, limitations, and externally valid implications.</div></div>
+  </div>
+</main>
+<div class="footer">ScientificSupport provides manuscript preparation support; authors retain full intellectual ownership and scientific responsibility.</div>
+</body>
+</html>

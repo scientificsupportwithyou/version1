@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ScientificSupport — Manuscript Preparation for Researchers</title>
+<meta name="description" content="Professional manuscript preparation support for Ph.D. and postgraduate researchers. Research Articles, Review Papers, Book Chapters."/>
+<meta name="robots" content="index,follow"/>
+<meta property="og:title" content="ScientificSupport — Manuscript Preparation for Researchers"/>
+<meta property="og:description" content="Professional manuscript preparation support for Ph.D. and postgraduate researchers."/>
+<meta property="og:type" content="website"/>
+<meta name="theme-color" content="#0f1e38"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0f1e38;--navy-mid:#1a2f55;--navy-light:#243d6e;
+  --blue:#4a86d4;--blue-soft:#7ab3f0;--blue-pale:#eef4fc;
+  --gold:#c9a84c;--gold-light:#e8c97a;
+  --cream:#faf8f3;--off-white:#f4f2ed;--white:#ffffff;
+  --text:#1a1a2e;--text-mid:#4a5568;--text-light:#8896aa;
+  --border:rgba(15,30,56,0.1);
+  --radius:10px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);font-size:15px;line-height:1.7;overflow-x:hidden}
+
+/* NAV */
+nav{background:var(--navy);padding:0 48px;display:flex;justify-content:space-between;align-items:center;height:60px;position:sticky;top:0;z-index:200;border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-logo{font-family:'Playfair Display',serif;font-size:20px;font-weight:500;color:#e8edf8;text-decoration:none}
+.nav-logo em{color:var(--blue-soft);font-style:normal}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{color:rgba(255,255,255,0.5);font-size:13px;text-decoration:none;letter-spacing:0.02em;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:var(--blue)!important;color:#fff!important;padding:7px 18px;border-radius:5px;font-weight:500}
+.nav-cta:hover{background:var(--blue-soft)!important;color:var(--navy)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:rgba(255,255,255,0.6);border-radius:2px;transition:.3s}
+
+/* HERO */
+.hero{background:var(--navy);position:relative;overflow:hidden;padding:88px 48px 76px;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% -10%,rgba(74,134,212,0.22) 0%,transparent 70%),radial-gradient(ellipse 40% 30% at 85% 85%,rgba(201,168,76,0.1) 0%,transparent 60%)}
+.hero-inner{position:relative;z-index:1;max-width:660px;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(74,134,212,0.15);border:1px solid rgba(122,179,240,0.3);color:var(--blue-soft);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:5px 16px;border-radius:20px;margin-bottom:26px;font-weight:500}
+.hero-badge::before{content:'';width:6px;height:6px;background:var(--blue-soft);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.25}}
+.hero h1{font-family:'Playfair Display',serif;font-size:46px;font-weight:500;color:#f0f4fb;line-height:1.18;margin-bottom:20px;letter-spacing:-0.01em}
+.hero h1 .accent{color:var(--gold-light)}
+.hero-sub{color:rgba(255,255,255,0.48);font-size:15px;line-height:1.8;max-width:460px;margin:0 auto 34px;font-weight:300}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:var(--blue);color:#fff;font-size:14px;font-weight:500;padding:12px 28px;border-radius:6px;border:none;cursor:pointer;text-decoration:none;transition:background .2s,transform .15s;display:inline-block}
+.btn-primary:hover{background:#3a76c4;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:rgba(255,255,255,0.65);font-size:14px;padding:12px 28px;border-radius:6px;border:1px solid rgba(255,255,255,0.18);cursor:pointer;text-decoration:none;transition:border-color .2s,color .2s;display:inline-block}
+.btn-ghost:hover{border-color:rgba(255,255,255,0.45);color:#fff}
+.hero-stats{display:flex;justify-content:center;gap:48px;margin-top:52px;padding-top:34px;border-top:1px solid rgba(255,255,255,0.07);flex-wrap:wrap}
+.stat-num{font-family:'Playfair Display',serif;font-size:26px;font-weight:600;color:var(--gold-light)}
+.stat-label{font-size:11px;color:rgba(255,255,255,0.32);letter-spacing:0.07em;text-transform:uppercase;margin-top:2px}
+
+/* NOTICE BAR */
+.notice-bar{background:var(--off-white);border-bottom:1px solid var(--border);padding:10px 48px;text-align:center}
+.notice-bar p{font-size:12px;color:var(--text-light)}
+.notice-bar strong{color:var(--text-mid);font-weight:500}
+
+/* SECTIONS */
+.section{padding:72px 48px}
+.section-alt{background:var(--off-white)}
+.section-dark{background:var(--navy)}
+.container{max-width:920px;margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue);font-weight:500;margin-bottom:8px}
+.section-dark .eyebrow{color:var(--blue-soft)}
+h2{font-family:'Playfair Display',serif;font-size:30px;font-weight:500;color:var(--text);margin-bottom:10px;letter-spacing:-0.01em}
+.section-dark h2{color:#eef2fa}
+.section-intro{font-size:14px;color:var(--text-light);max-width:500px;margin-bottom:40px;font-weight:300;line-height:1.75}
+.section-dark .section-intro{color:rgba(255,255,255,0.38)}
+
+/* WHY SECTION */
+.why-body{font-size:14.5px;color:var(--text-mid);line-height:1.85;font-weight:300;max-width:680px;margin-bottom:36px}
+.why-body strong{color:var(--text);font-weight:500}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.pillar{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+.pillar-icon{width:38px;height:38px;background:var(--blue-pale);border-radius:9px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.pillar-icon svg{width:18px;height:18px;stroke:var(--navy-light);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.pillar h4{font-size:14px;font-weight:500;color:var(--text);margin-bottom:5px}
+.pillar p{font-size:12.5px;color:var(--text-light);line-height:1.6;font-weight:300}
+
+/* LAYERED SERVICE TABLE */
+.service-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border)}
+.service-table th{background:var(--navy);color:rgba(255,255,255,0.7);font-size:11.5px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;padding:13px 18px;text-align:left}
+.service-table td{padding:13px 18px;font-size:13px;border-bottom:1px solid var(--border);vertical-align:top}
+.service-table td:first-child{font-weight:500;color:var(--navy);width:38%;white-space:nowrap}
+.service-table td:last-child{color:var(--text-mid);font-weight:300}
+.service-table tr:last-child td{border-bottom:none}
+.service-table tr:hover td{background:#fafbff}
+.table-note{font-size:12px;color:var(--text-light);margin-top:12px;font-style:italic;font-weight:300}
+
+/* SERVICES CARDS */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
+.svc-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:26px;position:relative;transition:box-shadow .2s,transform .2s}
+.svc-card:hover{box-shadow:0 8px 36px rgba(15,30,56,0.09);transform:translateY(-2px)}
+.svc-card.featured{border:1.5px solid var(--blue)}
+.featured-tag{position:absolute;top:-10px;left:20px;background:var(--navy);color:var(--blue-soft);font-size:10px;font-weight:500;letter-spacing:0.06em;padding:3px 12px;border-radius:10px;border:1px solid var(--blue)}
+.svc-icon{width:42px;height:42px;background:var(--blue-pale);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.svc-icon svg{width:20px;height:20px;stroke:var(--navy-light);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.svc-card h3{font-size:15px;font-weight:500;color:var(--text);margin-bottom:7px}
+.svc-card p{font-size:12.5px;color:var(--text-light);line-height:1.65;margin-bottom:16px;font-weight:300}
+.svc-features{list-style:none;margin-bottom:20px}
+.svc-features li{font-size:12px;color:var(--text-mid);padding:4px 0;display:flex;align-items:center;gap:8px;border-bottom:1px solid #f4f2ed}
+.svc-features li:last-child{border-bottom:none}
+.svc-features li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--blue);flex-shrink:0}
+.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
+.svc-price{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;color:var(--navy)}
+.svc-price span{font-family:'DM Sans',sans-serif;font-size:11px;color:var(--text-light);font-weight:300}
+.svc-btn{display:inline-block;text-align:center;padding:9px 18px;background:var(--blue-pale);color:#1a4080;font-size:12.5px;font-weight:500;border-radius:6px;border:1px solid #c5d8f0;cursor:pointer;text-decoration:none;transition:background .2s}
+.svc-card.featured .svc-btn{background:var(--navy);color:var(--blue-soft);border-color:var(--navy)}
+.svc-btn:hover{opacity:0.82}
+
+
+/* HOW IT WORKS */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.step{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius);padding:22px}
+.step-num{width:34px;height:34px;background:rgba(74,134,212,0.18);border:1px solid rgba(122,179,240,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:var(--blue-soft);margin-bottom:14px}
+.step h4{font-size:14px;font-weight:500;color:#eef2fa;margin-bottom:6px}
+.step p{font-size:12.5px;color:rgba(255,255,255,0.37);line-height:1.65;font-weight:300}
+
+/* DISCIPLINES */
+.disc-wrap{display:flex;flex-wrap:wrap;gap:9px}
+.disc-pill{background:#fff;border:1px solid var(--border);border-radius:20px;padding:6px 16px;font-size:12.5px;color:var(--text-mid);transition:border-color .2s,color .2s;cursor:default}
+.disc-pill:hover{border-color:var(--blue);color:var(--navy)}
+
+/* SCOPE */
+.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.scope-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+.scope-card h4{font-size:13px;font-weight:500;color:var(--text);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.scope-dot{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.scope-dot.yes{background:#e6f4ee}
+.scope-dot.no{background:#fdecea}
+.scope-dot svg{width:11px;height:11px;stroke-width:2.5}
+.scope-dot.yes svg{stroke:#2a7a50}
+.scope-dot.no svg{stroke:#c0392b}
+.scope-list{list-style:none}
+.scope-list li{font-size:12.5px;color:var(--text-mid);padding:5px 0;border-bottom:1px solid #f4f2ed;font-weight:300}
+.scope-list li:last-child{border-bottom:none}
+
+/* CTA BOX */
+.cta-box{background:var(--navy);border-radius:16px;padding:48px;text-align:center;position:relative;overflow:hidden}
+.cta-box::before{content:'';position:absolute;top:-60px;left:50%;transform:translateX(-50%);width:400px;height:260px;background:radial-gradient(ellipse,rgba(74,134,212,0.22) 0%,transparent 70%)}
+.cta-box h2{color:#eef2fa;position:relative}
+.cta-box p{color:rgba(255,255,255,0.42);font-size:14px;margin:10px 0 28px;font-weight:300;position:relative}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+.btn-cta{background:var(--blue);color:#fff;font-size:14px;font-weight:500;padding:12px 28px;border-radius:6px;border:none;cursor:pointer;text-decoration:none;transition:background .2s;display:inline-block}
+.btn-cta:hover{background:#3a76c4}
+.btn-cta-ghost{background:transparent;color:rgba(255,255,255,0.6);font-size:14px;padding:12px 28px;border-radius:6px;border:1px solid rgba(255,255,255,0.15);cursor:pointer;text-decoration:none;transition:border-color .2s,color .2s;display:inline-block}
+.btn-cta-ghost:hover{border-color:rgba(255,255,255,0.4);color:#fff}
+
+/* FOOTER */
+footer{background:#080f1e;padding:40px 48px 26px}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:24px;border-bottom:1px solid rgba(255,255,255,0.06);padding-bottom:26px;margin-bottom:18px}
+.footer-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:500;color:#e0e8f4}
+.footer-logo em{color:var(--blue-soft);font-style:normal}
+.footer-tag{font-size:12px;color:rgba(255,255,255,0.22);margin-top:4px}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.footer-links a{color:rgba(255,255,255,0.26);font-size:12px;text-decoration:none;transition:color .2s}
+.footer-links a:hover{color:rgba(255,255,255,0.6)}
+.footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-copy{font-size:11px;color:rgba(255,255,255,0.16)}
+.footer-disc{font-size:11px;color:rgba(255,255,255,0.16);max-width:560px;line-height:1.7}
+
+/* CHAT FAB */
+.chat-fab{position:fixed;bottom:26px;right:26px;width:54px;height:54px;background:var(--blue);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:999;box-shadow:0 4px 20px rgba(74,134,212,0.45);transition:transform .2s,box-shadow .2s;text-decoration:none}
+.chat-fab:hover{transform:scale(1.08);box-shadow:0 6px 28px rgba(74,134,212,0.55)}
+.chat-fab svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chat-dot{position:absolute;top:11px;right:11px;width:10px;height:10px;background:#4cde8a;border-radius:50%;border:2px solid var(--blue)}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero-inner>*{animation:fadeUp .65s ease both}
+.hero-inner>*:nth-child(1){animation-delay:.05s}
+.hero-inner>*:nth-child(2){animation-delay:.15s}
+.hero-inner>*:nth-child(3){animation-delay:.25s}
+.hero-inner>*:nth-child(4){animation-delay:.35s}
+.hero-inner>*:nth-child(5){animation-delay:.45s}
+
+@media(max-width:768px){
+  nav,footer,.hero,.section,.notice-bar{padding-left:20px;padding-right:20px}
+  .hero h1{font-size:32px}
+  .hero-stats{gap:28px}
+  .nav-links{display:none}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:60px;left:0;right:0;background:var(--navy);padding:20px;gap:16px;border-bottom:1px solid rgba(255,255,255,0.08)}
+  .hamburger{display:flex}
+  .scope-grid{grid-template-columns:1fr}
+  .cta-box{padding:32px 24px}
+  .service-table{font-size:12px}
+  .service-table td{padding:10px 14px}
+}
+
+/* Dark theme overrides */
+body{background:
+  radial-gradient(900px 500px at 20% 0%,rgba(201,168,76,0.12),transparent 60%),
+  radial-gradient(900px 500px at 100% 10%,rgba(99,164,255,0.12),transparent 55%),
+  linear-gradient(180deg,#06101d 0%,#0a1526 100%);color:#e6eef9}
+nav{background:rgba(6,16,29,0.92);backdrop-filter:blur(12px)}
+.hero{background:linear-gradient(180deg,#08111e 0%,#101f35 100%)}
+.notice-bar,.section-alt,.section-dark{background:#0b1626}
+.section h2,.section-dark h2,.section .eyebrow,.section-dark .eyebrow,.why-body,.section-intro,.table-note,.pillar p,.svc-card p,.svc-features li,.disc-pill,.scope-list li,.step p,.footer-copy,.footer-disc{color:#aec0d8}
+.why-body strong,.pillar h4,.svc-card h3,.svc-price,.scope-card h4,.step h4,.footer-logo,.nav-logo,.hero h1,.hero-sub,.notice-bar strong,.service-table th,.service-table td:first-child{color:#f6f9fe}
+.pillars .pillar,.svc-card,.step,.scope-card,.service-table,.cta-box{background:#0e1a2d;border-color:rgba(180,204,235,0.12)}
+.service-table th,.service-table tr:hover td{background:#0a1424}
+.service-table td:last-child{color:#ccd8e8}
+.disc-pill,.svc-btn,.btn-ghost,.btn-cta-ghost,.action-btn.secondary{background:#13253f;color:#dce9fb;border-color:rgba(99,164,255,0.24)}
+.svc-card.featured .svc-btn,.btn-primary,.btn-cta{background:linear-gradient(135deg,#d4b15a 0%,#f0d37b 100%);color:#08111f;border-color:rgba(240,211,123,0.34)}
+.btn-primary:hover,.btn-cta:hover{background:linear-gradient(135deg,#e0bf69 0%,#f4dc8c 100%)}
+.cta-box{background:linear-gradient(180deg,#0a1424 0%,#0e1a2d 100%);border:1px solid rgba(180,204,235,0.12)}
+.cta-box p{color:#d0deef}
+.cta-email{display:inline-flex;align-items:center;gap:8px;color:#f6e7b6;font-size:13px;text-decoration:none;border:1px solid rgba(240,211,123,0.28);background:rgba(240,211,123,0.08);padding:9px 14px;border-radius:999px;position:relative;margin-bottom:14px}
+.cta-email:hover{border-color:rgba(240,211,123,0.48)}
+.science-visual{padding:0 48px 14px}
+.science-panel{max-width:920px;margin:0 auto;background:#0e1a2d;border:1px solid rgba(180,204,235,0.12);border-radius:18px;padding:20px;box-shadow:0 18px 36px rgba(0,0,0,0.2)}
+.science-panel-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px}
+.science-panel h3{font-family:'Playfair Display',serif;font-size:18px;color:#f6f9fe;font-weight:500}
+.science-panel p{font-size:12.5px;color:#b6c5da;max-width:620px}
+.science-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.science-item{background:#0a1424;border:1px solid rgba(180,204,235,0.12);border-radius:14px;padding:16px}
+.science-item-icon{width:44px;height:44px;border-radius:12px;background:#12243f;border:1px solid rgba(99,164,255,0.22);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.science-item-icon svg{width:20px;height:20px;stroke:#d4b15a;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.science-item h4{font-size:14px;color:#f6f9fe;font-weight:500;margin-bottom:6px}
+.science-item p{font-size:12px;color:#b6c5da;line-height:1.6}
+
+/* PUBLICATION SUPPORT LAYERS */
+.section-heading-row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.subtle-callout{font-size:12px;color:#b6c5da;max-width:600px}
+.layer-grid,.compliance-grid,.package-grid,.audience-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.layer-card,.compliance-card,.package-card,.audience-card{background:#0e1a2d;border:1px solid rgba(180,204,235,0.12);border-radius:14px;padding:20px;box-shadow:0 10px 24px rgba(0,0,0,0.16)}
+.layer-card h3,.compliance-card h3,.package-card h3,.audience-card h3{font-size:16px;color:#f6f9fe;font-weight:500;margin-bottom:8px}
+.layer-card p,.compliance-card p,.package-card p,.audience-card p{font-size:12.5px;color:#b6c5da;line-height:1.7}
+.layer-icon,.compliance-icon,.audience-icon{width:42px;height:42px;background:#12243f;border:1px solid rgba(99,164,255,0.22);border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.layer-icon svg,.compliance-icon svg,.audience-icon svg{width:19px;height:19px;stroke:#d4b15a;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.layer-features,.package-features,.audience-list{list-style:none;margin-top:12px}
+.layer-features li,.package-features li,.audience-list li{font-size:12px;color:#dce9fb;padding:4px 0 4px 16px;position:relative;line-height:1.55}
+.layer-features li::before,.package-features li::before,.audience-list li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:#63a4ff}
+.package-card.featured{border-color:rgba(240,211,123,0.45);box-shadow:0 16px 36px rgba(0,0,0,0.22)}
+.package-badge{display:inline-flex;align-items:center;gap:6px;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:#08111f;background:linear-gradient(135deg,#d4b15a 0%,#f0d37b 100%);padding:4px 10px;border-radius:999px;margin-bottom:10px;font-weight:600}
+.package-price{font-family:'Playfair Display',serif;font-size:24px;color:#f6f9fe;font-weight:600;margin:12px 0 8px}
+.package-price span{font-family:'DM Sans',sans-serif;font-size:11px;color:#b6c5da;font-weight:300}
+.compliance-grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.compliance-card .compliance-tag{font-size:11px;color:#d4b15a;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px}
+
+</style>
+<link rel="canonical" href="./index.html"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════ -->
+<nav>
+  <a class="nav-logo" href="index.html">Scientific<em>Support</em></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#why">Why Us</a>
+    <a href="#services">Services</a>
+    <a href="#publication-layers">Layers</a>
+    <a href="#compliance">Compliance</a>
+    <a href="#packages">Packages</a>
+    <a href="#process">Process</a>
+    <a href="#disciplines">Disciplines</a>
+    <a href="#scope">Scope</a>
+    <a href="start.html" class="nav-cta">Start a project →</a>
+  </div>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Manuscript Preparation Support</div>
+    <h1>Your research deserves<br><span class="accent">clear, structured</span> writing</h1>
+    <p class="hero-sub">Professional manuscript preparation for Ph.D. and postgraduate researchers — from rough draft to submission-ready document.</p>
+    <div class="hero-btns">
+      <a href="#services" class="btn-primary">View services</a>
+      <a href="start.html" class="btn-ghost">Start a project →</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">4</div><div class="stat-label">Manuscript types</div></div>
+      <div><div class="stat-num">12+</div><div class="stat-label">Disciplines</div></div>
+      <div><div class="stat-num">100%</div><div class="stat-label">Author ownership</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCOPE NOTICE BAR -->
+<div class="notice-bar">
+  <p><strong>Scope notice:</strong> ScientificSupport provides writing, structuring, and formatting assistance only. Submission and publication remain the sole responsibility of the author.</p>
+</div>
+
+<!-- SCIENTIFIC VISUAL LAYER -->
+<section class="science-visual">
+  <div class="science-panel">
+    <div class="science-panel-top">
+      <div>
+        <h3>Scientific workflow at a glance</h3>
+        <p>A visual layer showing how a manuscript moves from research question to structured output. This sits between the introduction and service details as a bridge panel.</p>
+      </div>
+    </div>
+    <div class="science-grid">
+      <div class="science-item">
+        <div class="science-item-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 6v6l4 2"/></svg></div>
+        <h4>Question framing</h4>
+        <p>Start with the research question, scope, and writing goal.</p>
+      </div>
+      <div class="science-item">
+        <div class="science-item-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg></div>
+        <h4>Evidence capture</h4>
+        <p>Gather literature, notes, figures, and source material.</p>
+      </div>
+      <div class="science-item">
+        <div class="science-item-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 16l4-4 3 3 5-6"/></svg></div>
+        <h4>Structure design</h4>
+        <p>Organize sections, layers, and the manuscript sequence.</p>
+      </div>
+      <div class="science-item">
+        <div class="science-item-icon"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h5M8 16h6"/></svg></div>
+        <h4>Publication output</h4>
+        <p>Deliver polished, submission-ready scientific writing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PUBLICATION SUPPORT LAYERS
+════════════════════════════════════════ -->
+<section class="section" id="publication-layers">
+  <div class="container">
+    <div class="section-heading-row">
+      <div>
+        <div class="eyebrow">Publication layers</div>
+        <h2>Support across the publication journey</h2>
+      </div>
+      <p class="subtle-callout">This section follows the reference-style layout: a grid of practical support layers that take the manuscript from targeting to post-submission refinement.</p>
+    </div>
+    <div class="layer-grid">
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
+        <h3>Journal selection</h3>
+        <p>Match scope, audience, and indexing fit before submission so the manuscript enters the right review track.</p>
+        <ul class="layer-features"><li>Scope fit evaluation</li><li>Indexing awareness</li><li>Journal tier comparison</li></ul>
+      </div>
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/></svg></div>
+        <h3>Pre-submission review</h3>
+        <p>Refine structure, logic, and section integrity before formal submission to reduce avoidable editorial rejection.</p>
+        <ul class="layer-features"><li>Readiness assessment</li><li>Scope and novelty checks</li><li>Gap clarity refinement</li></ul>
+      </div>
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h6M8 16h4"/></svg></div>
+        <h3>Manuscript formatting</h3>
+        <p>Adjust layout, references, headings, tables, figures, and word limits to the chosen journal template.</p>
+        <ul class="layer-features"><li>Reference style conversion</li><li>Figure/table alignment</li><li>Word count control</li></ul>
+      </div>
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></div>
+        <h3>Submission assistance</h3>
+        <p>Prepare the submission package, metadata, and supporting documents needed to complete the journal portal process.</p>
+        <ul class="layer-features"><li>Cover letter support</li><li>Author details</li><li>Upload readiness</li></ul>
+      </div>
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M8 10l3 3 5-5"/></svg></div>
+        <h3>Reviewer response</h3>
+        <p>Prepare point-by-point responses that are courteous, evidence-based, and aligned to reviewer concerns.</p>
+        <ul class="layer-features"><li>Response mapping</li><li>Revision tracking</li><li>Scientific rebuttal drafting</li></ul>
+      </div>
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M7 15l3-4 3 2 4-5"/></svg></div>
+        <h3>Artwork editing</h3>
+        <p>Improve scientific visuals, redraw figures, and optimize readability for editorial and peer-review requirements.</p>
+        <ul class="layer-features"><li>Graphical cleanup</li><li>Figure redrawing</li><li>Caption polishing</li></ul>
+      </div>
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div>
+        <h3>Plagiarism correction</h3>
+        <p>Reduce similarity risk by restructuring text, improving citations, and preserving scientific intent.</p>
+        <ul class="layer-features"><li>Similarity awareness</li><li>Citation integrity</li><li>Paraphrase refinement</li></ul>
+      </div>
+      <div class="layer-card">
+        <div class="layer-icon"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M9 8l4 4-4 4"/></svg></div>
+        <h3>Post-acceptance support</h3>
+        <p>Handle the final publication-ready tasks that often follow acceptance, including final corrections and production checks.</p>
+        <ul class="layer-features"><li>Proof correction</li><li>Final compliance check</li><li>Publication handoff</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     COMPLIANCE & GUIDELINES
+════════════════════════════════════════ -->
+<section class="section section-alt" id="compliance">
+  <div class="container">
+    <div class="section-heading-row">
+      <div>
+        <div class="eyebrow">Compliance</div>
+        <h2>Guideline-driven publication support</h2>
+      </div>
+      <p class="subtle-callout">Aligned to established reporting and publication standards so the manuscript is easier to review and less likely to be rejected for format issues.</p>
+    </div>
+    <div class="compliance-grid">
+      <div class="compliance-card"><div class="compliance-tag">COPE</div><h3>Publication ethics</h3><p>Transparency, conflict management, authorship clarity, and ethical editorial conduct.</p></div>
+      <div class="compliance-card"><div class="compliance-tag">ICMJE</div><h3>Authorship guidance</h3><p>Contribution logic, disclosure structure, and manuscript accountability language.</p></div>
+      <div class="compliance-card"><div class="compliance-tag">PRISMA</div><h3>Review reporting</h3><p>Support for review articles and evidence summaries with clear search and screening logic.</p></div>
+      <div class="compliance-card"><div class="compliance-tag">CONSORT</div><h3>Trial reporting</h3><p>Helpful for interventional and clinical writing requiring structured trial reporting.</p></div>
+      <div class="compliance-card"><div class="compliance-tag">STROBE</div><h3>Observational studies</h3><p>Useful for cohort, case-control, and cross-sectional manuscripts.</p></div>
+      <div class="compliance-card"><div class="compliance-tag">GPP</div><h3>Good publication practice</h3><p>Supports consistency, disclosure quality, and a reviewer-friendly final presentation.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PACKAGES
+════════════════════════════════════════ -->
+<section class="section" id="packages">
+  <div class="container">
+    <div class="section-heading-row">
+      <div>
+        <div class="eyebrow">Packages</div>
+        <h2>Choose the level of publication support</h2>
+      </div>
+      <p class="subtle-callout">These tiers reflect a publication-support ladder similar to the reference page, while staying aligned with your manuscript-focused services.</p>
+    </div>
+    <div class="package-grid">
+      <div class="package-card">
+        <h3>Standard</h3>
+        <p>Best for early-stage manuscripts that need structure, formatting, and basic publication-readiness support.</p>
+        <div class="package-price">Entry level <span>manuscript support</span></div>
+        <ul class="package-features"><li>Journal fit discussion</li><li>Formatting and references</li><li>Basic clarity editing</li><li>Cover note draft</li></ul>
+      </div>
+      <div class="package-card featured">
+        <div class="package-badge">Most chosen</div>
+        <h3>Advanced</h3>
+        <p>For manuscripts that need deeper language work, submission preparation, and peer-review readiness.</p>
+        <div class="package-price">Expanded <span>publication support</span></div>
+        <ul class="package-features"><li>All Standard features</li><li>Submission package support</li><li>Figure/table refinement</li><li>Pre-submission review</li></ul>
+      </div>
+      <div class="package-card">
+        <h3>Elite</h3>
+        <p>End-to-end support for complex manuscripts, detailed revisions, and reviewer-response cycles.</p>
+        <div class="package-price">Complete <span>end-to-end support</span></div>
+        <ul class="package-features"><li>All Advanced features</li><li>Reviewer response drafting</li><li>Post-acceptance handoff</li><li>Priority revision support</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     WHO WE SERVE
+════════════════════════════════════════ -->
+<section class="section section-alt" id="audience">
+  <div class="container">
+    <div class="section-heading-row">
+      <div>
+        <div class="eyebrow">Who we serve</div>
+        <h2>Built for researchers across career stages</h2>
+      </div>
+      <p class="subtle-callout">This section keeps the audience logic clear, like the reference site, while matching your research-writing positioning.</p>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card"><div class="audience-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.6-4 4.5-6 8-6s6.4 2 8 6"/></svg></div><h3>PhD scholars</h3><p>Ideal for thesis-driven writing, proposal drafting, and submission readiness across early and advanced research stages.</p></div>
+      <div class="audience-card"><div class="audience-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 17V7l5-3v13"/><path d="M12 17V9l5-2v10"/></svg></div><h3>Early career researchers</h3><p>Useful for first submissions, journal targeting, and building a repeatable publication workflow.</p></div>
+      <div class="audience-card"><div class="audience-icon"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></div><h3>Clinicians and academics</h3><p>Supports clinical, translational, and teaching-focused research outputs that need precision and professionalism.</p></div>
+      <div class="audience-card"><div class="audience-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M8 10h8M8 14h5"/></svg></div><h3>Institutions and teams</h3><p>For departments or research groups looking for structured support across multiple manuscripts and publication types.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     WHY SCIENTIFICSUPPORT
+════════════════════════════════════════ -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="eyebrow">Why ScientificSupport?</div>
+    <h2>Written by researchers, for researchers</h2>
+    <p class="why-body">
+      Manuscript writing is the final — and most underestimated — barrier between your research and its audience. ScientificSupport was founded to bridge the gap between strong scientific work and publication-ready writing.<br><br>
+      Our support specialists have deep familiarity with the structural and linguistic demands of biomedical research, with particular expertise in <strong>neurobiology</strong>, <strong>microbiology</strong>, and the broader life sciences. We understand how a Methods section should be sequenced, how a Discussion should be framed around your specific findings, and how to translate dense scientific data into a coherent, compelling academic narrative.<br><br>
+      We do not write your science. We write <em>with</em> you — ensuring your work reaches reviewers in its strongest possible form.
+    </p>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h4>Subject-area familiarity</h4>
+        <p>Support specialists with backgrounds in life sciences and biomedical research — not generalist editors.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 12h6M9 16h4M5 8h14M5 4h14v16H5z"/></svg>
+        </div>
+        <h4>Structural precision</h4>
+        <p>Every manuscript section built to journal and discipline-specific standards — from IMRaD to structured review formats.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        </div>
+        <h4>Complete confidentiality</h4>
+        <p>Your drafts, your data, and your identity are handled with strict privacy. We never share your work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     LAYERED SERVICE TABLE
+════════════════════════════════════════ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="eyebrow">Writing support</div>
+    <h2>From Abstract to Discussion — every layer covered</h2>
+    <p class="section-intro">Our manuscript preparation addresses every section of your document. Here is what we work on in each layer.</p>
+    <table class="service-table">
+      <thead>
+        <tr>
+          <th>Manuscript Section</th>
+          <th>What We Address</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Title &amp; Keywords</td><td>Clarity, indexability, and alignment with target journal scope and audience</td></tr>
+        <tr><td>Abstract</td><td>Structured summary — Background, Objective, Methods, Results, Conclusion — within word limits</td></tr>
+        <tr><td>Introduction</td><td>Funnel structure from broad context down to your specific research gap and objective</td></tr>
+        <tr><td>Methods</td><td>Logical sequencing, reproducibility language, ethical statement placement, subheading organization</td></tr>
+        <tr><td>Results</td><td>Data narration, figure and table legend writing, factual precision, tense consistency</td></tr>
+        <tr><td>Discussion</td><td>Interpretation framing, linking findings to existing literature, limitation acknowledgement</td></tr>
+        <tr><td>Conclusion</td><td>Synthesis of contribution, significance statement, future directions</td></tr>
+        <tr><td>References</td><td>Format checking and citation consistency aligned to journal style guide</td></tr>
+      </tbody>
+    </table>
+    <p class="table-note">* All scientific content originates with the author. We structure, clarify, and refine — we do not generate data or fabricate results.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SERVICE PACKAGES
+════════════════════════════════════════ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="eyebrow">Services</div>
+    <h2>Choose your manuscript type</h2>
+    <p class="section-intro">Each service is scoped to a specific deliverable. Pay only when you are ready — no subscriptions, no monthly fees.</p>
+    <div class="services-grid">
+
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 10h12M4 14h8M4 18h10"/></svg>
+        </div>
+        <h3>Review Article</h3>
+        <p>Structured synthesis of literature with transparent evidence mapping, critical interpretation, and coherent thematic progression.</p>
+        <ul class="svc-features">
+          <li>Narrative, scoping, systematic, and umbrella formats</li>
+          <li>Search logic and evidence mapping support</li>
+          <li>Citation organization support</li>
+          <li>Critical appraisal language and synthesis framing</li>
+        </ul>
+        <div class="price-row">
+          <div class="svc-price">Enquire <span>for pricing</span></div>
+          <a class="svc-btn" href="review-article-framework.html">View framework</a>
+        </div>
+      </div>
+
+      <div class="svc-card featured">
+        <div class="featured-tag">Most requested</div>
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+        </div>
+        <h3>Research Article</h3>
+        <p>Full IMRaD manuscript development with section-level logic, methodological clarity, and interpretation-focused discussion framing.</p>
+        <ul class="svc-features">
+          <li>Abstract and keyword optimization</li>
+          <li>Full IMRaD architecture and transition logic</li>
+          <li>Results narration with figure/table storyline</li>
+          <li>Discussion depth, limitations, and significance framing</li>
+        </ul>
+        <div class="price-row">
+          <div class="svc-price">Enquire <span>for pricing</span></div>
+          <a class="svc-btn" href="research-article-framework.html">View framework</a>
+        </div>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v4H4zM4 12h16M4 16h16M4 20h10"/></svg>
+        </div>
+        <h3>Book Chapter</h3>
+        <p>Long-form scholarly chapter structuring for edited volumes, with concept-driven sequencing and citation-dense narrative control.</p>
+        <ul class="svc-features">
+          <li>Chapter outline architecture and argument scaffolding</li>
+          <li>Narrative flow, transitions, and section cohesion</li>
+          <li>Academic tone and register editing</li>
+          <li>Alignment with volume guidelines</li>
+        </ul>
+        <div class="price-row">
+          <div class="svc-price">Enquire <span>for pricing</span></div>
+          <a class="svc-btn" href="book-chapter-framework.html">View framework</a>
+        </div>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        </div>
+        <h3>Research Proposal Writing</h3>
+        <p>Proposal development support for thesis, grant, and project submissions with defensible rationale, objectives, and methodological roadmap.</p>
+        <ul class="svc-features">
+          <li>Problem statement, gap, and novelty articulation</li>
+          <li>Aims, objectives, hypotheses, and research questions</li>
+          <li>Design, methods, feasibility, and timeline framework</li>
+          <li>Expected outcomes, impact, and risk mitigation writing</li>
+        </ul>
+        <div class="price-row">
+          <div class="svc-price">Enquire <span>for pricing</span></div>
+          <a class="svc-btn" href="research-proposal-framework.html">View framework</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     HOW IT WORKS
+════════════════════════════════════════ -->
+<section class="section section-dark" id="process">
+  <div class="container">
+    <div class="eyebrow">Process</div>
+    <h2>How it works</h2>
+    <p class="section-intro">Pay → Submit Draft → Anonymous Consultation. Three steps from first click to manuscript delivery.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Pay securely</h4>
+        <p>Choose your manuscript type and complete a secure online payment. You receive an instant confirmation email.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Submit your draft</h4>
+        <p>After payment, you are redirected to our Project Intake Form. Share your draft, target journal, and support needs.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Anonymous consultation</h4>
+        <p>Connect with our specialist via live chat. We work through structure, language, and section-by-section edits together.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h4>Receive your manuscript</h4>
+        <p>Get your structured, edited manuscript back — ready for your final review and journal submission.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     DISCIPLINES
+════════════════════════════════════════ -->
+<section class="section section-alt" id="disciplines">
+  <div class="container">
+    <div class="eyebrow">Fields supported</div>
+    <h2>Disciplines we work with</h2>
+    <p class="section-intro">Our support covers a broad range of natural, applied, and health sciences at postgraduate and doctoral level.</p>
+    <div class="disc-wrap">
+      <span class="disc-pill">Neurobiology</span>
+      <span class="disc-pill">Microbiology</span>
+      <span class="disc-pill">Biochemistry</span>
+      <span class="disc-pill">Molecular Biology</span>
+      <span class="disc-pill">Pharmacology</span>
+      <span class="disc-pill">Clinical Research</span>
+      <span class="disc-pill">Environmental Science</span>
+      <span class="disc-pill">Materials Engineering</span>
+      <span class="disc-pill">Computational Biology</span>
+      <span class="disc-pill">Biotechnology</span>
+      <span class="disc-pill">Immunology</span>
+      <span class="disc-pill">Public Health</span>
+      <span class="disc-pill">Genetics</span>
+      <span class="disc-pill">Food Science</span>
+      <span class="disc-pill">Chemistry</span>
+      <span class="disc-pill">Agricultural Science</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SCOPE & ETHICS
+════════════════════════════════════════ -->
+<section class="section" id="scope">
+  <div class="container">
+    <div class="eyebrow">Scope &amp; ethics</div>
+    <h2>What we do and do not do</h2>
+    <p class="section-intro">Transparency about our role ensures a professional and ethical working relationship from the first interaction.</p>
+    <div class="scope-grid">
+      <div class="scope-card">
+        <h4>
+          <span class="scope-dot yes"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+          Within our scope
+        </h4>
+        <ul class="scope-list">
+          <li>Manuscript structuring and section organization</li>
+          <li>Academic language and clarity editing</li>
+          <li>Abstract drafting from author notes</li>
+          <li>IMRaD structure and logical sequencing</li>
+          <li>Discussion and conclusion framing</li>
+          <li>Citation and reference format guidance</li>
+          <li>Alignment with journal author guidelines</li>
+        </ul>
+      </div>
+      <div class="scope-card">
+        <h4>
+          <span class="scope-dot no"><svg viewBox="0 0 12 12"><line x1="3" y1="3" x2="9" y2="9"/><line x1="9" y1="3" x2="3" y2="9"/></svg></span>
+          Outside our scope
+        </h4>
+        <ul class="scope-list">
+          <li>Conducting or designing research</li>
+          <li>Generating or fabricating data of any kind</li>
+          <li>Writing full content without author input</li>
+          <li>Managing journal submission on your behalf</li>
+          <li>Guaranteeing publication outcomes</li>
+          <li>Statistical analysis or data interpretation</li>
+          <li>Any form of academic misconduct</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CTA SECTION
+════════════════════════════════════════ -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Ready to prepare your manuscript?</h2>
+      <p>Reach out via live chat or start your project now. We'll discuss your manuscript, timeline, and scope before any work begins.</p>
+      <a class="cta-email" href="mailto:systemsupportwithyou@gmail.com">Email id: systemsupportwithyou@gmail.com</a>
+      <div class="cta-btns">
+        <a href="start.html" class="btn-cta">Start a project →</a>
+        <a href="#contact" class="btn-cta-ghost">Contact us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">Scientific<em>Support</em></div>
+      <div class="footer-tag">Manuscript preparation for researchers</div>
+    </div>
+    <div class="footer-links">
+      <a href="#why">Why Us</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#scope">Scope &amp; ethics</a>
+      <a href="start.html">Start project</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 ScientificSupport. All rights reserved.</div>
+    <div class="footer-disc">
+      ScientificSupport provides manuscript structuring, language editing, and formatting assistance only. We do not conduct research, generate scientific data, manage journal submissions, or guarantee publication outcomes. All intellectual content, data, and findings originate solely with the author. Submission to journals or publishers remains the exclusive responsibility of the researcher.
+    </div>
+  </div>
+</footer>
+
+<!-- Floating contact button -->
+<a href="#contact" class="chat-fab" title="Contact us">
+  <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+  <div class="chat-dot"></div>
+</a>
+
+<script>
+function toggleNav(){
+  var nl=document.getElementById('navLinks');
+  nl.classList.toggle('open');
+}
+</script>
+
+</body>
+</html>

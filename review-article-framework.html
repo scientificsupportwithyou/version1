@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Review Article Frameworks | ScientificSupport</title>
+<meta name="description" content="Detailed review article formats: narrative, scoping, systematic, umbrella, meta-analysis, and rapid reviews with visual frameworks."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0f1e38;--blue:#4a86d4;--blue-soft:#7ab3f0;--gold:#c9a84c;--cream:#faf8f3;--off:#f4f2ed;--text:#1a1a2e;--mid:#4a5568;--light:#8896aa;--line:rgba(15,30,56,.12)}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.7}
+nav{height:62px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:20}
+.brand{font-family:'Playfair Display',serif;color:#e9eef9;text-decoration:none;font-size:20px}.brand em{color:var(--blue-soft);font-style:normal}
+.back{color:rgba(255,255,255,.62);text-decoration:none;font-size:13px}.back:hover{color:#fff}
+.hero{padding:56px 24px 34px;background:linear-gradient(165deg,#0f1e38 0%,#18335d 65%,#22467b 100%)}
+.hero-wrap{max-width:1040px;margin:0 auto}
+.kicker{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9ec4f5;margin-bottom:8px}
+h1{font-family:'Playfair Display',serif;color:#f1f5fd;font-size:38px;font-weight:500;line-height:1.2;max-width:740px}
+.hero p{color:rgba(255,255,255,.72);max-width:720px;margin-top:12px}
+.container{max-width:1040px;margin:0 auto;padding:40px 24px}
+h2{font-family:'Playfair Display',serif;font-size:30px;font-weight:500;margin-bottom:10px}
+.lead{color:var(--light);margin-bottom:26px}
+.type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.type-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.type-card h3{font-size:17px;color:var(--navy);margin-bottom:6px}
+.type-card p{font-size:13px;color:var(--mid)}
+.badge{display:inline-block;background:#eaf3ff;color:#2f5e9c;border:1px solid #cfe0f5;font-size:11px;padding:3px 8px;border-radius:999px;margin-bottom:8px}
+.fig-panel{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.fig-title{font-size:15px;font-weight:500;color:var(--navy);margin-bottom:10px}
+.pipeline{display:grid;grid-template-columns:repeat(5,minmax(120px,1fr));gap:10px;align-items:center}
+.node{background:var(--off);border:1px solid #d6deea;border-radius:12px;padding:12px;min-height:86px;position:relative}
+.node h4{font-size:12px;color:var(--navy);margin-bottom:4px}.node p{font-size:11.5px;color:var(--mid);line-height:1.45}
+.node:after{content:'→';position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:#86a7d3;font-size:17px}
+.pipeline .node:last-child:after{display:none}
+.flowgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.box{background:#f8fbff;border:1px solid #d8e7fa;border-radius:10px;padding:10px}
+.box h4{font-size:12px;color:#264b81;margin-bottom:4px}.box p{font-size:12px;color:var(--mid)}
+.structure{margin-top:20px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row{display:grid;grid-template-columns:210px 1fr;border-bottom:1px solid var(--line);background:#fff}
+.row:last-child{border-bottom:none}
+.row div{padding:12px 14px;font-size:13px}
+.row .col1{color:var(--navy);font-weight:500;background:#f9fbff}
+.footer{padding:34px 24px;text-align:center;color:#66758f;font-size:12px}
+@media(max-width:900px){.pipeline{grid-template-columns:1fr}.node:after{content:'↓';left:50%;right:auto;top:auto;bottom:-15px;transform:translateX(-50%)}.pipeline .node:last-child:after{display:none}.row{grid-template-columns:1fr}}
+
+/* Dark theme overrides */
+body{background:
+  radial-gradient(900px 500px at 20% 0%,rgba(201,168,76,0.10),transparent 60%),
+  radial-gradient(900px 500px at 100% 10%,rgba(99,164,255,0.10),transparent 55%),
+  linear-gradient(180deg,#06101d 0%,#0a1526 100%);color:#e6eef9}
+nav{background:rgba(6,16,29,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(180,204,235,0.12)}
+.hero{background:linear-gradient(165deg,#08111e 0%,#101f35 100%)}
+.type-card,.fig-panel,.structure,.row,.box{background:#0e1a2d;border-color:rgba(180,204,235,0.12)}
+.type-card h3,.fig-title,.row .col1,h1,h2,.brand{color:#f6f9fe}
+.type-card p,.lead,.box p,.row div,.footer{color:#b6c5da}
+.badge{background:#13253f;color:#dce9fb;border-color:rgba(99,164,255,0.24)}
+.node,.q{background:#0a1424;border-color:rgba(180,204,235,0.12)}
+.node h4,.q h4,.qgrid,.pipeline .node p,.q p{color:#d8e4f4}
+.q p{color:#b6c5da}
+.row .c1{background:#0a1424;color:#f6f9fe}
+.figure-strip{margin-top:18px;background:#0e1a2d;border:1px solid rgba(180,204,235,0.12);border-radius:16px;padding:18px}
+.figure-strip-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px}
+.figure-strip h3{font-family:'Playfair Display',serif;font-size:18px;color:#f6f9fe;font-weight:500}
+.figure-strip p{font-size:12.5px;color:#b6c5da;max-width:640px}
+.icon-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.icon-box{background:#0a1424;border:1px solid rgba(180,204,235,0.12);border-radius:14px;padding:14px}
+.icon-box svg{width:24px;height:24px;stroke:#d4b15a;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.icon-box h4{font-size:13px;color:#f6f9fe;font-weight:500;margin-bottom:4px}
+.icon-box p{font-size:12px;color:#b6c5da;line-height:1.6}
+
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html">Scientific<em>Support</em></a>
+  <a class="back" href="index.html#services">Back to services</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-wrap">
+    <div class="kicker">Service Framework</div>
+    <h1>Review Article: detailed formats and evidence synthesis pathways</h1>
+    <p>This page explains which review format to choose, how each layer is built, and how evidence is transformed into a publishable scholarly narrative.</p>
+  </div>
+</section>
+
+<main class="container">
+  <section class="figure-strip" aria-label="Review article illustration">
+    <div class="figure-strip-top">
+      <div>
+        <h3>Scientific illustration: evidence funnel to synthesis</h3>
+        <p>A visual structure for review papers using icon-based stages instead of the earlier custom chart.</p>
+      </div>
+    </div>
+    <div class="icon-row">
+      <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><h4>Search</h4><p>Locate and define the literature base.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/></svg><h4>Screen</h4><p>Filter studies by relevance and quality.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h5M8 16h6"/></svg><h4>Extract</h4><p>Pull methods, findings, and comparisons.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 16l4-4 3 3 5-6"/></svg><h4>Compare</h4><p>Identify conflicts, patterns, and gaps.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h5M8 16h6"/></svg><h4>Synthesis</h4><p>Present the final scholarly conclusion.</p></div>
+    </div>
+  </section>
+  <h2>Major review article types</h2>
+  <p class="lead">Different review designs answer different scientific questions. Choosing the right design early improves methodological clarity and reviewer confidence.</p>
+  <div class="type-grid">
+    <article class="type-card"><span class="badge">Narrative Review</span><h3>Concept-led synthesis</h3><p>Best for broad conceptual debates, mechanism summaries, and hypothesis-oriented literature integration where rigid study pooling is not the main objective.</p></article>
+    <article class="type-card"><span class="badge">Scoping Review</span><h3>Evidence landscape mapping</h3><p>Used to map the breadth of evidence, population coverage, methods used, and unresolved domains before designing deeper systematic investigation.</p></article>
+    <article class="type-card"><span class="badge">Systematic Review</span><h3>Protocol-driven synthesis</h3><p>Built from explicit inclusion criteria and reproducible search strategy, with transparent screening and bias reporting aligned to PRISMA-like structure.</p></article>
+    <article class="type-card"><span class="badge">Meta-analysis</span><h3>Quantitative effect pooling</h3><p>Combines effect sizes across eligible studies, examines heterogeneity, and provides weighted estimates for overall magnitude and precision.</p></article>
+    <article class="type-card"><span class="badge">Umbrella Review</span><h3>Review of reviews</h3><p>Synthesizes conclusions from multiple systematic reviews or meta-analyses to support high-level policy or translational decisions.</p></article>
+    <article class="type-card"><span class="badge">Rapid Review</span><h3>Time-bounded evidence summary</h3><p>Accelerated review design with constrained scope and transparent shortcuts, appropriate for urgent decision contexts.</p></article>
+  </div>
+
+  <section class="fig-panel" aria-label="Pictorial synthesis pipeline">
+    <div class="fig-title">Pictorial Representation 1: Review synthesis pipeline</div>
+    <div class="pipeline">
+      <div class="node"><h4>Question Design</h4><p>Define PICO or thematic objective and scope boundaries.</p></div>
+      <div class="node"><h4>Search Logic</h4><p>Select databases, keywords, and date/language filters.</p></div>
+      <div class="node"><h4>Screening</h4><p>Apply inclusion-exclusion criteria and quality filters.</p></div>
+      <div class="node"><h4>Extraction</h4><p>Build comparison matrix: methods, outcomes, limitations.</p></div>
+      <div class="node"><h4>Synthesis</h4><p>Generate thematic, mechanistic, or pooled-effect conclusions.</p></div>
+    </div>
+  </section>
+
+  <section class="fig-panel" aria-label="Pictorial study flow">
+    <div class="fig-title">Pictorial Representation 2: PRISMA-style study flow blocks</div>
+    <div class="flowgrid">
+      <div class="box"><h4>Identified records</h4><p>Database and source retrieval before duplicate removal.</p></div>
+      <div class="box"><h4>Screened titles/abstracts</h4><p>Initial relevance check using predefined objective criteria.</p></div>
+      <div class="box"><h4>Full-text assessed</h4><p>Eligibility checked for methods, outcomes, and reporting quality.</p></div>
+      <div class="box"><h4>Included in synthesis</h4><p>Final set for thematic narrative and/or quantitative pooling.</p></div>
+    </div>
+  </section>
+
+  <h2 style="margin-top:24px;">Layer-by-layer manuscript format</h2>
+  <div class="structure">
+    <div class="row"><div class="col1">Layer 1: Objective and Scope</div><div>State why this review is needed now, define the population/problem area, and clarify whether the goal is mapping, evaluation, or pooled inference.</div></div>
+    <div class="row"><div class="col1">Layer 2: Methods Transparency</div><div>Document search terms, databases, date range, inclusion rules, exclusion rationale, and any protocol reference to support reproducibility.</div></div>
+    <div class="row"><div class="col1">Layer 3: Evidence Architecture</div><div>Group studies by mechanism, model, population, intervention, or endpoint to prevent descriptive listing and improve analytical coherence.</div></div>
+    <div class="row"><div class="col1">Layer 4: Critical Synthesis</div><div>Highlight convergent findings, contradictory findings, methodological strengths, bias risks, and unresolved gaps that shape future work.</div></div>
+    <div class="row"><div class="col1">Layer 5: Translation and Outlook</div><div>Present practical implications, theoretical advancement, and realistic next-step recommendations for research, clinical, or policy settings.</div></div>
+  </div>
+</main>
+
+<div class="footer">ScientificSupport provides writing and structuring assistance. Scientific conclusions and data ownership remain with the author.</div>
+</body>
+</html>

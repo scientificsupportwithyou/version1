@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Book Chapter Framework | ScientificSupport</title>
+<meta name="description" content="Book chapter scientific writing framework with architecture map and section-level development layers."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0f1e38;--blue:#4a86d4;--cream:#faf8f3;--off:#f4f2ed;--line:rgba(15,30,56,.12);--text:#1a1a2e;--mid:#4a5568;--light:#8896aa}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.7}
+nav{height:62px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 28px}.brand{font-family:'Playfair Display',serif;color:#ebf0fa;text-decoration:none;font-size:20px}.brand em{font-style:normal;color:#7ab3f0}.back{font-size:13px;color:rgba(255,255,255,.65);text-decoration:none}
+.hero{padding:56px 24px;background:linear-gradient(170deg,#0f1e38 0%,#284f81 100%)}.wrap{max-width:1040px;margin:0 auto}.kicker{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9fc7f9}h1{font-family:'Playfair Display',serif;color:#f3f7fe;font-size:38px;font-weight:500;line-height:1.2;margin-top:8px}.hero p{color:rgba(255,255,255,.72);max-width:740px;margin-top:10px}
+.container{max-width:1040px;margin:0 auto;padding:36px 24px}
+h2{font-family:'Playfair Display',serif;font-size:30px;font-weight:500;margin-bottom:10px}.lead{color:var(--light);margin-bottom:22px}
+.arch{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.ribbon{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.pill{background:var(--off);border:1px solid #d9e0ea;border-radius:999px;padding:10px 12px;text-align:center;font-size:12.5px;color:var(--navy);font-weight:500}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+.card h3{font-size:15px;color:var(--navy);margin-bottom:6px}.card p{font-size:12.5px;color:var(--mid)}
+.table{margin-top:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.r{display:grid;grid-template-columns:220px 1fr;border-bottom:1px solid var(--line)}.r:last-child{border-bottom:none}.r div{padding:12px 14px;font-size:13px}.r .c1{background:#f9fbff;color:var(--navy);font-weight:500}
+.footer{padding:32px 24px;text-align:center;color:#66758f;font-size:12px}
+@media(max-width:900px){.ribbon{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.r{grid-template-columns:1fr}}
+
+/* Dark theme overrides */
+body{background:
+  radial-gradient(900px 500px at 20% 0%,rgba(201,168,76,0.10),transparent 60%),
+  radial-gradient(900px 500px at 100% 10%,rgba(99,164,255,0.10),transparent 55%),
+  linear-gradient(180deg,#06101d 0%,#0a1526 100%);color:#e6eef9}
+nav{background:rgba(6,16,29,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(180,204,235,0.12)}
+.hero{background:linear-gradient(170deg,#08111e 0%,#101f35 100%)}
+.arch,.card,.table,.r{background:#0e1a2d;border-color:rgba(180,204,235,0.12)}
+.pill,.card h3,h1,h2,.brand{color:#f6f9fe}
+.card p,.lead,.r div,.footer{color:#b6c5da}
+.pill{background:#13253f;border-color:rgba(99,164,255,0.24)}
+.r .c1{background:#0a1424;color:#f6f9fe}
+.figure-strip{margin-top:18px;background:#0e1a2d;border:1px solid rgba(180,204,235,0.12);border-radius:16px;padding:18px}
+.figure-strip-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px}
+.figure-strip h3{font-family:'Playfair Display',serif;font-size:18px;color:#f6f9fe;font-weight:500}
+.figure-strip p{font-size:12.5px;color:#b6c5da;max-width:640px}
+.icon-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.icon-box{background:#0a1424;border:1px solid rgba(180,204,235,0.12);border-radius:14px;padding:14px}
+.icon-box svg{width:24px;height:24px;stroke:#d4b15a;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.icon-box h4{font-size:13px;color:#f6f9fe;font-weight:500;margin-bottom:4px}
+.icon-box p{font-size:12px;color:#b6c5da;line-height:1.6}
+
+</style>
+</head>
+<body>
+<nav><a class="brand" href="index.html">Scientific<em>Support</em></a><a class="back" href="index.html#services">Back to services</a></nav>
+<section class="hero"><div class="wrap"><div class="kicker">Service Framework</div><h1>Book Chapter: concept-driven long-form scholarly architecture</h1><p>Book chapters require strong macro-organization and cross-section continuity. This framework supports conceptual depth without losing narrative control.</p></div></section>
+<main class="container">
+  <section class="figure-strip" aria-label="Book chapter illustration">
+    <div class="figure-strip-top">
+      <div>
+        <h3>Scientific illustration: chapter architecture ribbon</h3>
+        <p>A visual layer for book chapters using icon-based stages for concept framing, evidence weaving, and closure.</p>
+      </div>
+    </div>
+    <div class="icon-row">
+      <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><h4>Concept</h4><p>Set the core topic and purpose.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h6M8 16h4"/></svg><h4>Sections</h4><p>Arrange chapters and subheadings.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M5 20h14"/><path d="M6 16l4-4 3 3 5-6"/></svg><h4>Evidence</h4><p>Weave sources into the argument.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M9 8l4 4-4 4"/></svg><h4>Transitions</h4><p>Connect themes across long sections.</p></div>
+      <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h5M8 16h6"/></svg><h4>Closure</h4><p>Summarize implications and outlook.</p></div>
+    </div>
+  </section>
+  <h2>Pictorial representation: chapter architecture ribbon</h2>
+  <p class="lead">Each stage strengthens coherence from chapter objective to conclusion-level synthesis.</p>
+  <section class="arch">
+    <div class="ribbon">
+      <div class="pill">Scope and objective</div>
+      <div class="pill">Concept map and sections</div>
+      <div class="pill">Evidence integration</div>
+      <div class="pill">Cross-section transitions</div>
+      <div class="pill">Closing synthesis</div>
+    </div>
+  </section>
+
+  <section class="grid" style="margin-top:14px;">
+    <article class="card"><h3>Pictorial representation: conceptual spine</h3><p>Foundational claim -> mechanistic detail -> critical comparison -> translational implication. This prevents section drift and fragmented narrative.</p></article>
+    <article class="card"><h3>Pictorial representation: citation layering</h3><p>Use high-impact foundational papers for framing, mid-tier studies for detail, and recent literature for frontier relevance.</p></article>
+    <article class="card"><h3>Suitable chapter styles</h3><p>Foundational topic chapter, methods-driven chapter, disease/theme chapter, translational perspective chapter, or interdisciplinary integration chapter.</p></article>
+    <article class="card"><h3>Editorial quality controls</h3><p>Terminology consistency, heading hierarchy, figure-caption style uniformity, citation style conformance, and redundancy trimming.</p></article>
+  </section>
+
+  <h2 style="margin-top:20px;">Layer-by-layer chapter format</h2>
+  <div class="table">
+    <div class="r"><div class="c1">Layer 1: Chapter premise</div><div>Define chapter objective, target audience, and scientific boundaries before drafting subsection details.</div></div>
+    <div class="r"><div class="c1">Layer 2: Macro-structure</div><div>Create top-level section map that reflects conceptual flow, not just a list of unrelated subtopics.</div></div>
+    <div class="r"><div class="c1">Layer 3: Evidence weaving</div><div>Embed studies where they advance argument, balancing historical context and current-state insights.</div></div>
+    <div class="r"><div class="c1">Layer 4: Narrative cohesion</div><div>Use transition statements and micro-summaries to keep the reader oriented across long sections.</div></div>
+    <div class="r"><div class="c1">Layer 5: Scholarly closure</div><div>Conclude with conceptual synthesis, unresolved issues, and forward-looking chapter implications.</div></div>
+  </div>
+</main>
+<div class="footer">ScientificSupport offers chapter writing structure and language support; scholarly claims remain the author's responsibility.</div>
+</body>
+</html>
